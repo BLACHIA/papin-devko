@@ -105,7 +105,7 @@ export default function Hero() {
             <ArrowDown className="w-4 h-4 group-hover:translate-y-0.5 transition-transform" />
           </a>
           <a
-            href="https://github.com/PapinPhilibert"
+            href="https://github.com/BLACHIA"
             target="_blank"
             rel="noopener noreferrer"
             className="px-7 py-3.5 rounded-xl glassmorphism text-white font-semibold text-sm hover:bg-white/10 hover:scale-105 transition-all duration-300 flex items-center gap-2 border border-white/10"

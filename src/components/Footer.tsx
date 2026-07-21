@@ -41,7 +41,7 @@ export default function Footer() {
               Email
             </a>
             <a
-              href="https://github.com/PapinPhilibert"
+              href="https://github.com/BLACHIA"
               target="_blank"
               rel="noopener noreferrer"
               className="text-slate-500 hover:text-white transition-colors flex items-center gap-1.5 text-sm"

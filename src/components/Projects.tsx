@@ -17,7 +17,7 @@ const projects = [
     gradient: 'from-indigo-500/20 to-purple-500/20',
     border: 'border-indigo-500/20',
     accent: 'text-indigo-400',
-    github: 'https://github.com/PapinPhilibert',
+    github: 'https://github.com/BLACHIA',
     emoji: '🚀',
     status: 'En production',
     statusColor: 'text-emerald-400 bg-emerald-400/10 border-emerald-400/20',
@@ -30,7 +30,7 @@ const projects = [
     gradient: 'from-blue-500/20 to-cyan-500/20',
     border: 'border-blue-500/20',
     accent: 'text-blue-400',
-    github: 'https://github.com/PapinPhilibert',
+    github: 'https://github.com/BLACHIA',
     emoji: '⚡',
     status: 'En développement',
     statusColor: 'text-yellow-400 bg-yellow-400/10 border-yellow-400/20',
@@ -43,7 +43,7 @@ const projects = [
     gradient: 'from-red-500/20 to-orange-500/20',
     border: 'border-red-500/20',
     accent: 'text-red-400',
-    github: 'https://github.com/PapinPhilibert',
+    github: 'https://github.com/BLACHIA',
     emoji: '🐍',
     status: 'En développement',
     statusColor: 'text-yellow-400 bg-yellow-400/10 border-yellow-400/20',
@@ -154,7 +154,7 @@ export default function Projects() {
               </div>
             </div>
             <a
-              href="https://github.com/PapinPhilibert"
+              href="https://github.com/BLACHIA"
               target="_blank"
               rel="noopener noreferrer"
               className="px-6 py-2.5 rounded-xl bg-gradient-to-r from-indigo-500 to-purple-600 text-white font-semibold text-sm hover:shadow-lg hover:shadow-indigo-500/30 hover:scale-105 transition-all duration-300 flex items-center gap-2"

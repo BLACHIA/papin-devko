@@ -23,7 +23,7 @@ const contactInfo = [
     icon: GithubIcon,
     label: 'GitHub',
     value: 'github.com/PapinPhilibert',
-    href: 'https://github.com/PapinPhilibert',
+    href: 'https://github.com/BLACHIA',
     color: 'text-purple-400',
     bg: 'bg-purple-500/10',
     border: 'border-purple-500/20',
